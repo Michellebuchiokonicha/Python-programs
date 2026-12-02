@@ -102,3 +102,18 @@ assert (
         "a": "a",
     }
 ), "clean and old string"
+
+
+
+def solution(numbers):
+    new_i = 0
+    result = []
+    while new_i < len(numbers) - 2:
+        if numbers[new_i] > numbers[new_i + 1] and numbers[new_i + 1] < numbers[new_i + 2]:
+            result.append(1)
+        elif numbers[new_i] < numbers[new_i + 1] and numbers[new_i + 1] > numbers[new_i + 2]:
+            result.append(1)
+        else:
+            result.append(0)
+        new_i += 1
+    return result
